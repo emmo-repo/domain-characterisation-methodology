@@ -453,7 +453,7 @@ chameo:hasMeasurementProbe rdf:type owl:ObjectProperty ;
 
 ###	https://w3id.org/emmo/domain/characterisation-methodology/chameo#hasMeasurementSample
 chameo:hasMeasurementSample rdf:type owl:ObjectProperty ;
-	rdfs:subPropertyOf emmo:EMMO_35c29eb6_f57e_48d8_85af_854f9e926e77 ;
+	rdfs:subPropertyOf emmo:EMMO_35c29eb6_f57e_48d8_85af_854f9e926e77 , chameo:hasCharacterisationInput ;
 	rdfs:domain chameo:CharacterisationMeasurementProcess ;
 	rdfs:range chameo:Sample ;
 	rdfs:comment "" ;
