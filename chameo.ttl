@@ -626,6 +626,16 @@ chameo:requiresLevelOfExpertise rdf:type owl:ObjectProperty ;
 	skos:prefLabel "requiresLevelOfExpertise"@en .
 
 
+###	https://w3id.org/emmo/domain/characterisation-methodology/chameo#hasTechnique
+chameo:hasTechnique rdf:type owl:ObjectProperty ;
+	rdfs:subPropertyOf emmo:EMMO_39c3815d_8cae_4c8f_b2ff_eeba24bec455 ;
+	rdfs:domain chameo:CharacterisationProcedure ;
+	rdfs:range chameo:CharacterisationTechnique ;
+	rdfs:comment "Relates a characterisation procedure to the technique used." ;
+	rdfs:label "hasTechnique"@en ;
+	skos:prefLabel "hasTechnique"@en .
+
+
 #################################################################
 #	Data properties
 #################################################################
