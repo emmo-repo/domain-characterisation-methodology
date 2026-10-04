@@ -136,6 +136,21 @@ foaf:name rdf:type owl:AnnotationProperty .
 foaf:page rdf:type owl:AnnotationProperty .
 
 
+###	https://w3id.org/emmo/domain/characterisation-methodology/chameo#hasTechnique
+chameo:technique rdf:type owl:ObjectProperty ;
+	rdfs:subPropertyOf rdfs:comment ;
+	rdfs:domain emmo:EMMO_472a0ca2_58bf_4618_b561_6fe68bd9fd49 ;
+	rdfs:range chameo:CharacterisationTechnique ;
+        rdfs:comment "Relates a procedure (characterisation procedure or measurement) to the characterisation technique used." ;
+        rdfs:comment """The natural relationship between a procedure (referent) and a technique (icon) would be hasIcon. However, in practice, measurement procedures are typically represented as individuals, while characterisation techniques are represented as classes.
+
+To avoid punning when using hasIcon, one would either need to create a technique individual (for example, a blank node) or define a restriction. Either approach would introduce unnecessary relationships into the graph and make SPARQL queries more complex.
+
+The technique annotation avoids this issue at the cost of reduced expressivity."""@en ;
+	rdfs:label "technique"@en ;
+	skos:prefLabel "technique"@en .
+
+
 #################################################################
 #	Object Properties
 #################################################################
